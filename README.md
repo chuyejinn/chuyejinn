@@ -54,4 +54,4 @@ GitHub · IntelliJ · Swagger
 
 ## Portfolio
 
-https://chuyejinn.github.io
+https://my-dev-portfolio-one-omega.vercel.app/
