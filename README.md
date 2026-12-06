@@ -84,5 +84,5 @@ Git · GitHub · IntelliJ IDEA
 
 ## Contact
 
-- Email: chuyejin0403@naver.com
+- Email: chuyejin403@gmail.com
 - Portfolio: https://my-dev-portfolio-one-omega.vercel.app
